@@ -21,6 +21,8 @@
 إصلاح عدم ظهور الخريطة عند إرسال الموقع الخاص بك
 إصلاح اغلاق درج الفيسات عند السحب للاعلى
 إصلاحات اخرى
+
+
 New Base Updated to 2.17.351 (PlayStore)
 Exclusive Ability to Send Text Broadcast to Groups (Only Text Messages)
 Exclusive Ability to Filter Message when Clear Chat
